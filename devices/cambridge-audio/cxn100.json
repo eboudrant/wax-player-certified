@@ -1,0 +1,53 @@
+{
+ "key": "cambridge-audio/cxn100",
+ "maker": "Cambridge Audio",
+ "model": "CXN100",
+ "status": "certified",
+ "people": 1,
+ "firmware": [
+  "v142-b-017"
+ ],
+ "not_ok": {
+  "volume": "off"
+ },
+ "reports": [
+  {
+   "by": "eboudrant",
+   "issue": 2,
+   "at": "2026-12-22",
+   "status": "certified",
+   "report": {
+    "report": 1,
+    "test": 1,
+    "app": "dev",
+    "maker": "Cambridge Audio",
+    "model": "CXN100",
+    "number": "4017",
+    "firmware": "v142-b-017",
+    "verdict": "pass",
+    "steps": {
+     "flac": "ok",
+     "mp3": "ok",
+     "wav": "ok",
+     "aiff": "ok",
+     "hires": "ok",
+     "pause": "ok",
+     "seek": "ok",
+     "next": "ok",
+     "gapless": "ok",
+     "stop": "ok",
+     "volume": "off",
+     "screen": "ok",
+     "standby": "ok"
+    },
+    "formats": [
+     "flac",
+     "mp3",
+     "wav",
+     "aiff"
+    ],
+    "counts": "seconds"
+   }
+  }
+ ]
+}

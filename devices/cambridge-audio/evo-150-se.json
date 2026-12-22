@@ -1,0 +1,51 @@
+{
+ "key": "cambridge-audio/evo-150-se",
+ "maker": "Cambridge Audio",
+ "model": "Evo 150 SE",
+ "status": "certified",
+ "people": 1,
+ "firmware": [
+  "v142-b-017"
+ ],
+ "not_ok": {},
+ "reports": [
+  {
+   "by": "eboudrant",
+   "issue": 1,
+   "at": "2026-12-22",
+   "status": "certified",
+   "report": {
+    "report": 1,
+    "test": 1,
+    "app": "dev",
+    "maker": "Cambridge Audio",
+    "model": "Evo 150 SE",
+    "number": "4013",
+    "firmware": "v142-b-017",
+    "verdict": "pass",
+    "steps": {
+     "flac": "ok",
+     "mp3": "ok",
+     "wav": "ok",
+     "aiff": "ok",
+     "hires": "ok",
+     "pause": "ok",
+     "seek": "ok",
+     "next": "ok",
+     "gapless": "ok",
+     "stop": "ok",
+     "volume": "ok",
+     "screen": "ok",
+     "standby": "ok"
+    },
+    "formats": [
+     "flac",
+     "mp3",
+     "wav",
+     "aiff"
+    ],
+    "counts": "seconds"
+   }
+  }
+ ]
+}

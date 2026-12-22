@@ -4,7 +4,10 @@
 with wax-player and send what they found. A person reads each report before it is added here.
 
 <!-- devices -->
-No device yet.
+| Device | | Good to know | Firmware tested | Tested by |
+|---|---|---|---|---|
+| [Cambridge Audio CXN100](devices/cambridge-audio/cxn100.json) | Certified | Volume: can be turned on or off | `v142-b-017` | 1 person: #2 |
+| [Cambridge Audio Evo 150 SE](devices/cambridge-audio/evo-150-se.json) | Certified |  | `v142-b-017` | 1 person: #1 |
 <!-- /devices -->
 
 "Certified" means that people who own this model ran the test and that their reports were read. It is not proof, and it does not come from the
